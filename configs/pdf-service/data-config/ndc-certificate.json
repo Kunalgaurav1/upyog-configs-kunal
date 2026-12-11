@@ -112,6 +112,14 @@
                 ]
               }
             ]
+          },
+          {
+            "qrcodeConfig": [
+              {
+                "variable": "qrcodeimage",
+                "value": "Application No: {{applicationNo}}, Property ID: {{propertyId}}, Tenant: {{tenantId}}"
+              }
+            ]
           }
         ]
       }
