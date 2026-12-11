@@ -568,7 +568,7 @@
                       "localisation": {
                         "required": true,
                         "prefix": null,
-                        "module": "rainmaker-profile"
+                        "module": "rainmaker-common"
                       }
                     },
                     {
@@ -603,7 +603,7 @@
                       "localisation": {
                         "required": true,
                         "prefix": null,
-                        "module": "rainmaker-profile"
+                        "module": "rainmaker-common"
                       }
                     },
                     {
@@ -638,7 +638,7 @@
                       "localisation": {
                         "required": true,
                         "prefix": null,
-                        "module": "rainmaker-profile"
+                        "module": "rainmaker-common"
                       }
                     },
                     {
@@ -673,7 +673,7 @@
                       "localisation": {
                         "required": true,
                         "prefix": null,
-                        "module": "rainmaker-profile"
+                        "module": "rainmaker-common"
                       }
                     },
                     {
