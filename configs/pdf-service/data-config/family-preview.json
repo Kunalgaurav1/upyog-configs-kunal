@@ -4,7 +4,7 @@
   "DataConfigs": {
     "moduleName": "family-services",
     "version": "1.0.0",
-    "baseKeyPath": "$.Families.*",
+    "baseKeyPath": "$.Family",
     "entityIdPath": "$.tenantId",
     "isCommonTableBorderRequired": true,
     "mappings": [
@@ -134,6 +134,7 @@
                     { "variable": "maritalStatus", "value": "maritalStatus" },
 
                     { "variable": "isDivyang", "value": "isDivyang" },
+                    { "variable": "divyangStatus", "value": "divyangStatus" },
                     { "variable": "divyangType", "value": "divyangType" },
                     { "variable": "divyangPercentage", "value": "divyangPercentage" },
                     { "variable": "divyangCertificateIssuedBy", "value": "divyangCertificateIssuedBy" },
@@ -331,7 +332,7 @@
               },
               {
                 "variable": "fmtDivyang",
-                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()});var tp=p[0]||'';var pc=p[1]||'';if(!tp||tp===na)return em;if(pc&&pc!==na)return tp+' ('+pc+'%)';return tp}}"
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()});var tp=p[0]||'';var pc=p[1]||'';var st=p[2]||'';if(!tp||tp===na)return em;var extra=[];if(pc&&pc!==na)extra.push(pc+'%');if(st&&st!==na)extra.push(st);return extra.length?tp+' ('+extra.join(', ')+')':tp}}"
               },
               {
                 "variable": "fmtCert",
